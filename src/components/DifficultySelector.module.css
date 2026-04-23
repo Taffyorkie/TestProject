@@ -1,0 +1,49 @@
+.selector {
+  display: flex;
+  justify-content: center;
+  gap: var(--nhs-space-2);
+  padding: var(--nhs-space-3) 0;
+}
+
+.difficultyButton {
+  padding: var(--nhs-space-2) var(--nhs-space-4);
+  border-radius: var(--nhs-border-radius);
+  font-size: var(--nhs-font-size-base);
+  font-weight: var(--nhs-font-weight-semibold);
+  transition: all var(--nhs-transition);
+  border: 2px solid transparent;
+}
+
+.easy {
+  background-color: var(--nhs-green);
+  color: var(--nhs-white);
+}
+
+.easy:hover {
+  background-color: #006630;
+}
+
+.medium {
+  background-color: var(--nhs-warm-yellow);
+  color: var(--nhs-black);
+}
+
+.medium:hover {
+  background-color: #e6a600;
+}
+
+.hard {
+  background-color: var(--nhs-red);
+  color: var(--nhs-white);
+}
+
+.hard:hover {
+  background-color: #b81f14;
+}
+
+@media (max-width: 480px) {
+  .difficultyButton {
+    padding: var(--nhs-space-1) var(--nhs-space-3);
+    font-size: var(--nhs-font-size-sm);
+  }
+}

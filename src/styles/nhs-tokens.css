@@ -1,0 +1,65 @@
+:root {
+  /* NHS Colours - Primary */
+  --nhs-blue: #005eb8;
+  --nhs-dark-blue: #003087;
+  --nhs-bright-blue: #0072ce;
+  --nhs-light-blue: #41b6e6;
+  --nhs-aqua-green: #00a499;
+  
+  /* NHS Colours - Neutrals */
+  --nhs-black: #212b32;
+  --nhs-dark-grey: #4c6272;
+  --nhs-mid-grey: #aeb7bd;
+  --nhs-pale-grey: #d8dde0;
+  --nhs-grey-1: #f0f4f5;
+  --nhs-grey-2: #e8edee;
+  --nhs-white: #ffffff;
+  
+  /* NHS Colours - Support */
+  --nhs-green: #007f3b;
+  --nhs-light-green: #78be20;
+  --nhs-warm-yellow: #ffb81c;
+  --nhs-orange: #ed8b00;
+  --nhs-red: #da291c;
+  --nhs-dark-red: #8a1538;
+  --nhs-pink: #ae2573;
+  --nhs-light-purple: #704c9c;
+  
+  /* NHS Focus */
+  --nhs-focus-colour: #ffeb3b;
+  --nhs-focus-text-colour: #212b32;
+  
+  /* Spacing (8px base unit) */
+  --nhs-space-1: 4px;
+  --nhs-space-2: 8px;
+  --nhs-space-3: 16px;
+  --nhs-space-4: 24px;
+  --nhs-space-5: 32px;
+  --nhs-space-6: 40px;
+  --nhs-space-7: 48px;
+  --nhs-space-8: 56px;
+  --nhs-space-9: 64px;
+  
+  /* Border radius */
+  --nhs-border-radius: 4px;
+  --nhs-border-radius-lg: 8px;
+  
+  /* Shadows */
+  --nhs-box-shadow: 0 2px 4px rgba(33, 43, 50, 0.1);
+  --nhs-box-shadow-hover: 0 4px 8px rgba(33, 43, 50, 0.15);
+  
+  /* Transitions */
+  --nhs-transition: 0.2s ease-in-out;
+  
+  /* Game-specific tokens */
+  --sudoku-cell-size: 48px;
+  --sudoku-cell-size-sm: 36px;
+  --sudoku-cell-size-lg: 56px;
+  --sudoku-border-thin: 1px solid var(--nhs-pale-grey);
+  --sudoku-border-thick: 3px solid var(--nhs-dark-blue);
+  --sudoku-cell-selected: #cce2f5;
+  --sudoku-cell-highlighted: #e8f4fd;
+  --sudoku-cell-error: #fce4e4;
+  --sudoku-cell-given: var(--nhs-grey-1);
+  --sudoku-cell-correct: #e6f5e9;
+}

@@ -1,0 +1,53 @@
+.header {
+  background-color: var(--nhs-blue);
+  padding: var(--nhs-space-3) 0;
+  box-shadow: var(--nhs-box-shadow);
+}
+
+.headerContent {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 var(--nhs-space-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--nhs-space-2);
+  text-decoration: none;
+}
+
+.nhsBadge {
+  background-color: var(--nhs-white);
+  color: var(--nhs-blue);
+  font-weight: var(--nhs-font-weight-bold);
+  font-size: var(--nhs-font-size-sm);
+  padding: 4px 8px;
+  border-radius: var(--nhs-border-radius);
+  letter-spacing: 0.5px;
+}
+
+.title {
+  color: var(--nhs-white);
+  font-size: var(--nhs-font-size-lg);
+  font-weight: var(--nhs-font-weight-bold);
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--nhs-white);
+  font-size: var(--nhs-font-size-sm);
+  opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: var(--nhs-font-size-base);
+  }
+  .subtitle {
+    display: none;
+  }
+}

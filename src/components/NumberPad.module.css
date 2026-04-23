@@ -1,0 +1,55 @@
+.numberPad {
+  display: flex;
+  justify-content: center;
+  gap: var(--nhs-space-2);
+  flex-wrap: wrap;
+  padding: var(--nhs-space-2) 0;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.numberButton {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--nhs-border-radius);
+  background-color: var(--nhs-white);
+  color: var(--nhs-blue);
+  font-size: var(--nhs-font-size-lg);
+  font-weight: var(--nhs-font-weight-bold);
+  border: 2px solid var(--nhs-blue);
+  transition: all var(--nhs-transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.numberButton:hover {
+  background-color: var(--nhs-blue);
+  color: var(--nhs-white);
+}
+
+.numberButton:active {
+  transform: scale(0.95);
+}
+
+.noteMode .numberButton {
+  border-color: var(--nhs-aqua-green);
+  color: var(--nhs-aqua-green);
+  font-size: var(--nhs-font-size-sm);
+}
+
+.noteMode .numberButton:hover {
+  background-color: var(--nhs-aqua-green);
+  color: var(--nhs-white);
+}
+
+@media (max-width: 480px) {
+  .numberButton {
+    width: 36px;
+    height: 36px;
+    font-size: var(--nhs-font-size-base);
+  }
+  .numberPad {
+    gap: var(--nhs-space-1);
+  }
+}

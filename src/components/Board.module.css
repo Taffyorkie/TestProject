@@ -1,0 +1,50 @@
+.boardWrapper {
+  display: flex;
+  justify-content: center;
+  padding: var(--nhs-space-3) 0;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(9, auto);
+  grid-template-rows: repeat(9, auto);
+  border: var(--sudoku-border-thick);
+  border-radius: var(--nhs-border-radius);
+  overflow: hidden;
+  box-shadow: var(--nhs-box-shadow);
+  background-color: var(--nhs-white);
+}
+
+/* Thick borders for 3x3 boxes */
+.board > :nth-child(n) {
+  border-right: var(--sudoku-border-thin);
+  border-bottom: var(--sudoku-border-thin);
+}
+
+/* Right border of 3rd and 6th columns (thick) */
+.board > :nth-child(9n+3),
+.board > :nth-child(9n+6) {
+  border-right: var(--sudoku-border-thick);
+}
+
+/* Last column - no right border */
+.board > :nth-child(9n) {
+  border-right: none;
+}
+
+/* Bottom border of 3rd and 6th rows (thick) */
+.board > :nth-child(n+19):nth-child(-n+27),
+.board > :nth-child(n+46):nth-child(-n+54) {
+  border-bottom: var(--sudoku-border-thick);
+}
+
+/* Last row - no bottom border */
+.board > :nth-child(n+73) {
+  border-bottom: none;
+}
+
+.paused {
+  filter: blur(5px);
+  pointer-events: none;
+  user-select: none;
+}

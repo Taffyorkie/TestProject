@@ -1,0 +1,54 @@
+.timerBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: var(--nhs-space-2) var(--nhs-space-3);
+}
+
+.timer {
+  font-size: var(--nhs-font-size-lg);
+  font-weight: var(--nhs-font-weight-bold);
+  color: var(--nhs-dark-blue);
+  font-variant-numeric: tabular-nums;
+}
+
+.pauseButton {
+  background-color: var(--nhs-blue);
+  color: var(--nhs-white);
+  padding: var(--nhs-space-1) var(--nhs-space-3);
+  border-radius: var(--nhs-border-radius);
+  font-size: var(--nhs-font-size-sm);
+  font-weight: var(--nhs-font-weight-semibold);
+  transition: background-color var(--nhs-transition);
+}
+
+.pauseButton:hover {
+  background-color: var(--nhs-dark-blue);
+}
+
+.difficultyBadge {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 12px;
+  font-size: var(--nhs-font-size-xs);
+  font-weight: var(--nhs-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.easy {
+  background-color: var(--nhs-green);
+  color: var(--nhs-white);
+}
+
+.medium {
+  background-color: var(--nhs-warm-yellow);
+  color: var(--nhs-black);
+}
+
+.hard {
+  background-color: var(--nhs-red);
+  color: var(--nhs-white);
+}

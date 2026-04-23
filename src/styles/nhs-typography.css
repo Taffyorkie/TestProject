@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --nhs-font-primary: 'Inter', Arial, sans-serif;
+  --nhs-font-size-xs: 0.75rem;   /* 12px */
+  --nhs-font-size-sm: 0.875rem;  /* 14px */
+  --nhs-font-size-base: 1rem;    /* 16px */
+  --nhs-font-size-md: 1.125rem;  /* 18px */
+  --nhs-font-size-lg: 1.25rem;   /* 20px */
+  --nhs-font-size-xl: 1.5rem;    /* 24px */
+  --nhs-font-size-2xl: 2rem;     /* 32px */
+  --nhs-font-size-3xl: 2.5rem;   /* 40px */
+  
+  --nhs-font-weight-regular: 400;
+  --nhs-font-weight-semibold: 600;
+  --nhs-font-weight-bold: 700;
+  
+  --nhs-line-height-tight: 1.2;
+  --nhs-line-height-normal: 1.5;
+  --nhs-line-height-relaxed: 1.625;
+}
+
+body {
+  font-family: var(--nhs-font-primary);
+  font-size: var(--nhs-font-size-base);
+  line-height: var(--nhs-line-height-normal);
+  color: var(--nhs-black);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--nhs-font-weight-bold);
+  line-height: var(--nhs-line-height-tight);
+  color: var(--nhs-black);
+  margin-top: 0;
+}
+
+h1 { font-size: var(--nhs-font-size-3xl); margin-bottom: var(--nhs-space-4); }
+h2 { font-size: var(--nhs-font-size-2xl); margin-bottom: var(--nhs-space-3); }
+h3 { font-size: var(--nhs-font-size-xl); margin-bottom: var(--nhs-space-3); }
+
+@media (max-width: 640px) {
+  h1 { font-size: var(--nhs-font-size-2xl); }
+  h2 { font-size: var(--nhs-font-size-xl); }
+  h3 { font-size: var(--nhs-font-size-lg); }
+}
